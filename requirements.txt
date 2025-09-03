@@ -1,0 +1,8 @@
+Flask
+numpy
+opencv-python
+dlib
+qrcode
+pyzbar
+mongoengine
+httpx
